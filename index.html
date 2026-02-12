@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-CAR Motors - Veículos de Alto Padrão com Procedência Garantida">
+    <title>E-CAR Motors | Veículos de Alto Padrão</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head> 
+
+<body>
+
+    <!-- TELA DE CARREGAMENTO MELHORADA -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-logo">
+                <img src="logo e-car.jpeg" alt="E-CAR Motors Logo" class="loader-logo-img">
+            </div>
+
+            <!-- Animação do carrinho de corrida -->
+            <div class="race-track">
+                <div class="track-line"></div>
+                <div class="race-car" id="raceCar">
+                    <svg viewBox="0 0 100 40" class="car-svg">
+                        <!-- Corpo do carro -->
+                        <path d="M10 30 L15 20 L30 15 L70 15 L85 20 L90 30 L10 30" fill="#b11226" />
+                        <!-- Teto -->
+                        <path d="M30 15 L35 8 L65 8 L70 15" fill="#8a0d1d" />
+                        <!-- Janelas -->
+                        <path d="M32 14 L36 9 L50 9 L50 14" fill="#1a1a1a" />
+                        <path d="M52 14 L52 9 L64 9 L68 14" fill="#1a1a1a" />
+                        <!-- Rodas -->
+                        <circle cx="25" cy="32" r="8" fill="#1a1a1a" class="wheel" />
+                        <circle cx="25" cy="32" r="4" fill="#333" class="wheel-inner" />
+                        <circle cx="75" cy="32" r="8" fill="#1a1a1a" class="wheel" />
+                        <circle cx="75" cy="32" r="4" fill="#333" class="wheel-inner" />
+                        <!-- Detalhes -->
+                        <rect x="12" y="25" width="8" height="3" fill="#ffcc00" />
+                        <rect x="80" y="25" width="8" height="3" fill="#ff0000" />
+                        <!-- Linhas de velocidade -->
+                        <line x1="0" y1="22" x2="-15" y2="22" stroke="#fff" stroke-width="2" class="speed-line"
+                            opacity="0.6" />
+                        <line x1="0" y1="26" x2="-20" y2="26" stroke="#fff" stroke-width="1.5" class="speed-line"
+                            opacity="0.4" />
+                        <line x1="0" y1="30" x2="-12" y2="30" stroke="#fff" stroke-width="1" class="speed-line"
+                            opacity="0.3" />
+                    </svg>
+                </div>
+                <div class="finish-flag">🏁</div>
+            </div>
+
+            <div class="loader-bar">
+                <div class="loader-progress" id="loaderProgress"></div>
+            </div>
+
+            <p class="loader-text">Carregando experiência premium...</p>
+            <p class="loader-percentage" id="loaderPercentage">0%</p>
+
+            <div class="loader-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVEGAÇÃO -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-logo">
+            <img src="logo e-car.jpeg" alt="E-CAR Motors" class="nav-logo-img">
+        </a>
+
+        <div class="nav-menu" id="navMenu">
+            <a href="#home" class="nav-item active" data-section="home">
+                <span>Início</span>
+            </a>
+            <a href="#portfolio" class="nav-item" data-section="portfolio">
+                <span>Portfólio</span>
+            </a>
+            <a href="#about" class="nav-item" data-section="about">
+                <span>Sobre</span>
+            </a>
+            <a href="#contact" class="nav-item" data-section="contact">
+                <span>Contato</span>
+            </a>
+        </div>
+
+        <a href="index1.html" class="nav-cta">
+            <span>Ver Estoque</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-bg-gradient"></div>
+            <div class="hero-bg-image" style="background-image: url('gif\ car.gif');">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                ESTOQUE PREMIUM 2026
+            </div>
+
+            <h1 class="hero-title">
+                <span class="title-line">Excelência em</span>
+                <span class="title-highlight">
+                    <span class="gradient-text">Automóveis Premium</span>
+                </span>
+            </h1>
+
+            <p class="hero-description">
+                Veículos de alto padrão com <strong>procedência garantida</strong>, acabamento premium e experiência
+                exclusiva de compra. <strong>Sua próxima jornada começa aqui.</strong>
+            </p>
+
+            <div class="hero-actions">
+                <a href="#portfolio" class="btn-primary">
+                    <span>Explorar Estoque</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="https://wa.me/5511914140102" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                    </svg>
+                    <span>Fale Conosco</span>
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-content">
+                        <span class="stat-value" data-count="500">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Clientes Satisfeitos</span>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-content">
+                        <span class="stat-value" data-count="10">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Anos de Mercado</span>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-content">
+                        <span class="stat-value" data-count="100">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Veículos Vendidos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Role para baixo</span>
+            <div class="scroll-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    </svg>
+                </div>
+                <h3>Procedência Garantida</h3>
+                <p>Todos os veículos passam por rigorosa verificação de histórico e documentação completa.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 6v6l4 2" />
+                    </svg>
+                </div>
+                <h3>Atendimento Premium</h3>
+                <p>Experiência de compra exclusiva com consultores especializados dedicados a você.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                        <line x1="1" y1="10" x2="23" y2="10" />
+                    </svg>
+                </div>
+                <h3>Financiamento Facilitado</h3>
+                <p>Parcelas que cabem no seu bolso com as melhores taxas e condições do mercado.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon
+                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                    </svg>
+                    Portfólio Premium
+                </span>
+                <h2 class="section-title">
+                    Destaques do <span class="highlight">Showroom</span>
+                </h2>
+                <p class="section-description">Conheça alguns dos modelos exclusivos disponíveis em nossa loja</p>
+            </div>
+
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- CARD 1: COROLLA -->
+                <article class="portfolio-card" data-id="1" data-car="Toyota Corolla XEi Hybrid 2024"
+                    data-brand="Toyota" data-model="Corolla XEi Hybrid" data-year="2024" data-price="139900" data-km="0"
+                    data-fuel="Híbrido" data-transmission="CVT" data-color="Branco"
+                    data-desc="Híbrido completo com tecnologia de ponta, econômico e confortável para o dia a dia. Motor 1.8 híbrido com 122cv combinados, consumo excepcional de até 18km/l na cidade."
+                    data-images='["Corolla XEi Hybrid 1.jpeg", "Corolla XEi Hybrid 2.jpeg", "Corolla XEi Hybrid 3.jpeg"]'
+                    data-optionals='["Ar Condicionado Digital Dual Zone", "Câmera de Ré HD", "Sensor de Estacionamento Dianteiro e Traseiro", "Wi-Fi Nativo 4G", "Keyless Entry & Go", "Rodas de Liga Leve 18\""]'>
+                    <div class="card-image">
+                        <img src="Corolla XEi Hybrid.jpeg"
+                            alt="Toyota Corolla XEi Hybrid 2024" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-new">
+                            <span class="card-brand">Toyota</span>
+                            <span class="card-year">2024</span>
+                        </div>
+                        <h3 class="card-title">Corolla XEi Hybrid</h3>
+                        <p class="card-desc">Híbrido • Conforto • Confiabilidade</p>
+                        <div class="card-specs">
+                            <span class="spec-item">CVT</span>
+                            <span class="spec-item">Híbrido</span>
+                            <span class="spec-item">0 km</span>
+                        </div>
+                        <div class="card-footer-new">
+                            <div class="card-price-section">
+                                <span class="price-label">A partir de</span>
+                                <div class="card-price">R$ 139.900</div>
+                                <span class="price-installment">ou 48x de R$ 3.108</span>
+                            </div>
+                            <div class="card-buttons">
+                                <button class="card-btn-details"
+                                    onclick="openDetailPage(this.closest('.portfolio-card'))">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                    <span>Ver Detalhes</span>
+                                </button>
+                                <a href="https://wa.me/5511914140102?text=Olá! Tenho interesse no Toyota Corolla XEi Hybrid 2024 - R$ 139.900"
+                                    target="_blank" rel="noopener noreferrer" class="card-btn-interest">
+                                    <span>Tenho Interesse</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARD 2: POLO GTI -->
+                <article class="portfolio-card" data-id="2" data-car="Volkswagen Polo GTI 2023" data-brand="Volkswagen"
+                    data-model="Polo GTI" data-year="2023" data-price="89900" data-km="15000" data-fuel="Gasolina"
+                    data-transmission="Automático DSG" data-color="Branco"
+                    data-desc="Esportivo ágil com motor turbo potente de 200cv, ideal para quem busca performance e diversão ao volante. Suspensão esportiva e acabamento premium."
+                    data-images='["Polo GTI 1.jpeg", "Polo GTI 2.jpeg", "Polo GTI 3.jpeg"]'
+                    data-optionals='["Ar Condicionado Digital", "Câmera de Ré", "Sensor de Estacionamento", "Teto Solar Panorâmico", "Bancos Esportivos Aquecidos", "Faróis LED Matrix"]'>
+                    <div class="card-image">
+                        <img src="Polo GTI.jpeg"
+                            alt="Volkswagen Polo GTI 2023" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-new">
+                            <span class="card-brand">Volkswagen</span>
+                            <span class="card-year">2023</span>
+                        </div>
+                        <h3 class="card-title">Polo GTI</h3>
+                        <p class="card-desc">Esportivo • Performance • Diversão</p>
+                        <div class="card-specs">
+                            <span class="spec-item">Automático</span>
+                            <span class="spec-item">Gasolina</span>
+                            <span class="spec-item">15k km</span>
+                        </div>
+                        <div class="card-footer-new">
+                            <div class="card-price-section">
+                                <span class="price-label">A partir de</span>
+                                <div class="card-price">R$ 89.900</div>
+                                <span class="price-installment">ou 48x de R$ 2.498</span>
+                            </div>
+                            <div class="card-buttons">
+                                <button class="card-btn-details"
+                                    onclick="openDetailPage(this.closest('.portfolio-card'))">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                    <span>Ver Detalhes</span>
+                                </button>
+                                <a href="https://wa.me/5511914140102?text=Olá! Tenho interesse no Volkswagen Polo GTI 2023 - R$ 89.900"
+                                    target="_blank" rel="noopener noreferrer" class="card-btn-interest">
+                                    <span>Tenho Interesse</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARD 3: CIVIC -->
+                <article class="portfolio-card" data-id="3" data-car="Honda Civic Touring 2023" data-brand="Honda"
+                    data-model="Civic Touring" data-year="2023" data-price="129900" data-km="20000" data-fuel="Flex"
+                    data-transmission="CVT" data-color="Branco"
+                    data-desc="Sedã premium com design esportivo revolucionário, tecnologia avançada Honda Sensing e economia de combustível excepcional. Interior premium com acabamento de alta qualidade."
+                    data-images='["Civic Touring1.jpeg", "Civic Touring2.jpeg", "Civic Touring3.jpeg"]'
+                    data-optionals='["Ar Condicionado Digital Dual Zone", "Câmera 360° de Alta Resolução", "Sensor de Estacionamento Inteligente", "Wi-Fi Nativo", "Honda Sensing Completo", "Rodas de Liga Leve 17\""]'>
+                    <div class="card-image">
+                        <img src="Civic Touring.jpeg"
+                            alt="Honda Civic Touring 2023" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-new">
+                            <span class="card-brand">Honda</span>
+                            <span class="card-year">2023</span>
+                        </div>
+                        <h3 class="card-title">Civic Touring</h3>
+                        <p class="card-desc">Design esportivo • Tecnologia • Economia</p>
+                        <div class="card-specs">
+                            <span class="spec-item">CVT</span>
+                            <span class="spec-item">Flex</span>
+                            <span class="spec-item">20k km</span>
+                        </div>
+                        <div class="card-footer-new">
+                            <div class="card-price-section">
+                                <span class="price-label">A partir de</span>
+                                <div class="card-price">R$ 129.900</div>
+                                <span class="price-installment">ou 48x de R$ 3.608</span>
+                            </div>
+                            <div class="card-buttons">
+                                <button class="card-btn-details"
+                                    onclick="openDetailPage(this.closest('.portfolio-card'))">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                    <span>Ver Detalhes</span>
+                                </button>
+                                <a href="https://wa.me/5511914140102?text=Olá! Tenho interesse no Honda Civic Touring 2023 - R$ 129.900"
+                                    target="_blank" rel="noopener noreferrer" class="card-btn-interest">
+                                    <span>Tenho Interesse</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARD 4: TRACKER -->
+                <article class="portfolio-card" data-id="4" data-car="Chevrolet Tracker Premier 2024"
+                    data-brand="Chevrolet" data-model="Tracker Premier" data-year="2024" data-price="132900"
+                    data-km="5000" data-fuel="Flex" data-transmission="Automático" data-color="Cinza Escuro"
+                    data-desc="SUV compacto com excelente custo-benefício, motor 1.0 turbo com 116cv, espaço interno generoso e tecnologia de conectividade avançada."
+                    data-images='["Tracker Premier1.jpeg", "Tracker Premier2.jpeg", "Tracker Premier3.jpeg"]'
+                    data-optionals='["Ar Condicionado Digital", "Wi-Fi Nativo", "Câmera de Ré", "Sensor de Estacionamento", "MyLink", "Rodas 17\""]'>
+                    <div class="card-image">
+                        <img src="Tracker Premier.jpeg"
+                            alt="Chevrolet Tracker Premier 2024" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-new">
+                            <span class="card-brand">Chevrolet</span>
+                            <span class="card-year">2024</span>
+                        </div>
+                        <h3 class="card-title">Tracker Premier</h3>
+                        <p class="card-desc">SUV • Conectividade • Espaço</p>
+                        <div class="card-specs">
+                            <span class="spec-item">Automático</span>
+                            <span class="spec-item">Flex</span>
+                            <span class="spec-item">5k km</span>
+                        </div>
+                        <div class="card-footer-new">
+                            <div class="card-price-section">
+                                <span class="price-label">A partir de</span>
+                                <div class="card-price">R$ 132.900</div>
+                                <span class="price-installment">ou 48x de R$ 3.686</span>
+                            </div>
+                            <div class="card-buttons">
+                                <button class="card-btn-details"
+                                    onclick="openDetailPage(this.closest('.portfolio-card'))">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                    <span>Ver Detalhes</span>
+                                </button>
+                                <a href="https://wa.me/5511914140102?text=Olá! Tenho interesse no Chevrolet Tracker Premier 2024 - R$ 132.900"
+                                    target="_blank" rel="noopener noreferrer" class="card-btn-interest">
+                                    <span>Tenho Interesse</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARD 5: COMPASS -->
+                <article class="portfolio-card" data-id="5" data-car="Jeep Compass Limited 2023" data-brand="Jeep"
+                    data-model="Compass Limited" data-year="2023" data-price="159900" data-km="18000" data-fuel="Diesel"
+                    data-transmission="Automático 9 marchas" data-color="Branco"
+                    data-desc="SUV premium com motor diesel de alta performance, tração 4x4 e acabamento sofisticado. Ideal para quem busca conforto e capacidade off-road."
+                    data-images='["Compass Limited1.jpeg", "Compass Limited2.jpeg", "Compass Limited3.jpeg"]'
+                    data-optionals='["Tração 4x4 Active Drive", "Teto Solar Panorâmico", "Bancos em Couro", "Central Multimídia 10.1\"", "Park Assist", "Faróis Full LED"]'>
+                    <div class="card-image">
+                        <img src="Compass Limited.jpeg"
+                            alt="Jeep Compass Limited 2023" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-new">
+                            <span class="card-brand">Jeep</span>
+                            <span class="card-year">2023</span>
+                        </div>
+                        <h3 class="card-title">Compass Limited</h3>
+                        <p class="card-desc">4x4 • Diesel • Premium</p>
+                        <div class="card-specs">
+                            <span class="spec-item">Automático</span>
+                            <span class="spec-item">Diesel</span>
+                            <span class="spec-item">18k km</span>
+                        </div>
+                        <div class="card-footer-new">
+                            <div class="card-price-section">
+                                <span class="price-label">A partir de</span>
+                                <div class="card-price">R$ 159.900</div>
+                                <span class="price-installment">ou 48x de R$ 4.442</span>
+                            </div>
+                            <div class="card-buttons">
+                                <button class="card-btn-details"
+                                    onclick="openDetailPage(this.closest('.portfolio-card'))">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                    <span>Ver Detalhes</span>
+                                </button>
+                                <a href="https://wa.me/5511914140102?text=Olá! Tenho interesse no Jeep Compass Limited 2023 - R$ 159.900"
+                                    target="_blank" rel="noopener noreferrer" class="card-btn-interest">
+                                    <span>Tenho Interesse</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARD 6: BMW 320i -->
+                <article class="portfolio-card" data-id="6" data-car="BMW 320i M Sport 2023" data-brand="BMW"
+                    data-model="320i M Sport" data-year="2023" data-price="249900" data-km="12000" data-fuel="Gasolina"
+                    data-transmission="Automático 8 marchas" data-color="Branco"
+                    data-desc="Sedã esportivo de luxo com motor 2.0 turbo de 184cv, acabamento M Sport exclusivo e tecnologia de ponta BMW. Experiência de condução incomparável."
+                    data-images='["320i M Sport1.jpeg", "320i M Sport2.jpeg", "320i M Sport3.jpeg"]'
+                    data-optionals='["Pacote M Sport", "Suspensão Adaptativa", "Teto Solar", "Bancos Esportivos", "Head-Up Display", "Harman Kardon Sound"]'>
+                    <div class="card-image">
+                        <img src="320i M Sport.jpeg"
+                            alt="BMW 320i M Sport 2023" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-new">
+                            <span class="card-brand">BMW</span>
+                            <span class="card-year">2023</span>
+                        </div>
+                        <h3 class="card-title">320i M Sport</h3>
+                        <p class="card-desc">Luxo • Performance • Tecnologia</p>
+                        <div class="card-specs">
+                            <span class="spec-item">Automático</span>
+                            <span class="spec-item">Gasolina</span>
+                            <span class="spec-item">12k km</span>
+                        </div>
+                        <div class="card-footer-new">
+                            <div class="card-price-section">
+                                <span class="price-label">A partir de</span>
+                                <div class="card-price">R$ 249.900</div>
+                                <span class="price-installment">ou 48x de R$ 6.942</span>
+                            </div>
+                            <div class="card-buttons">
+                                <button class="card-btn-details"
+                                    onclick="openDetailPage(this.closest('.portfolio-card'))">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                    <span>Ver Detalhes</span>
+                                </button>
+                                <a href="https://wa.me/5511914140102?text=Olá! Tenho interesse no BMW 320i M Sport 2023 - R$ 249.900"
+                                    target="_blank" rel="noopener noreferrer" class="card-btn-interest">
+                                    <span>Tenho Interesse</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="portfolio-cta">
+                <a href="index1.html"
+                    target="_blank" rel="noopener noreferrer" class="btn-primary large">
+                    <span>Ver Todo o Estoque</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PÁGINA DE DETALHES (MODAL) -->
+    <div class="detail-page" id="detailPage">
+        <div class="detail-overlay" onclick="closeDetailPage()"></div>
+        <div class="detail-container">
+            <button class="detail-close" onclick="closeDetailPage()" aria-label="Fechar detalhes">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+            </button>
+
+            <div class="detail-scroll-wrapper">
+                <div class="detail-content-new">
+                    <!-- COLUNA ESQUERDA - GALERIA E INFO -->
+                    <div class="detail-left-column">
+                        <!-- GALERIA DE IMAGENS -->
+                        <div class="detail-gallery-new">
+                            <div class="gallery-main-new">
+                                <img id="detailMainImage" src="/placeholder.svg" alt="Veículo">
+                                <div class="gallery-counter-new">
+                                    <span id="currentImageIndex">1</span>/<span id="totalImages">3</span>
+                                </div>
+                                <button class="gallery-nav-btn gallery-prev-new" onclick="previousImage()"
+                                    aria-label="Imagem anterior">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M15 18l-6-6 6-6" />
+                                    </svg>
+                                </button>
+                                <button class="gallery-nav-btn gallery-next-new" onclick="nextImage()"
+                                    aria-label="Próxima imagem">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M9 18l6-6-6-6" />
+                                    </svg>
+                                </button>
+                                <!-- Ícone de câmera -->
+                                <div class="gallery-camera-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                                        <circle cx="12" cy="13" r="4" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- INFO DO VEÍCULO -->
+                        <div class="detail-info-new">
+                            <div class="detail-header-new">
+                                <div class="detail-title-section">
+                                    <p class="detail-brand-new" id="detailBrand">CHEVROLET</p>
+                                    <h1 class="detail-title-new" id="detailTitle">Tracker Premier</h1>
+                                </div>
+                                <div class="detail-price-section">
+                                    <span class="price-value-new" id="detailPrice">R$ 132.900</span>
+                                    <span class="price-label-new">À vista</span>
+                                </div>
+                            </div>
+
+                            <!-- ESPECIFICAÇÕES EM GRID -->
+                            <div class="detail-specs-grid">
+                                <div class="spec-item-new">
+                                    <div class="spec-icon-new">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <rect x="3" y="4" width="18" height="18" rx="2" />
+                                            <line x1="16" y1="2" x2="16" y2="6" />
+                                            <line x1="8" y1="2" x2="8" y2="6" />
+                                            <line x1="3" y1="10" x2="21" y2="10" />
+                                        </svg>
+                                    </div>
+                                    <span class="spec-label-new">Ano</span>
+                                    <span class="spec-value-new" id="detailYear">2023</span>
+                                </div>
+                                <div class="spec-item-new">
+                                    <div class="spec-icon-new">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <path d="M12 6v6l4 2" />
+                                        </svg>
+                                    </div>
+                                    <span class="spec-label-new">Quilometragem</span>
+                                    <span class="spec-value-new" id="detailKm">15.000 km</span>
+                                </div>
+                                <div class="spec-item-new">
+                                    <div class="spec-icon-new">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                            <polyline points="14 2 14 8 20 8" />
+                                            <line x1="12" y1="18" x2="12" y2="12" />
+                                            <line x1="9" y1="15" x2="15" y2="15" />
+                                        </svg>
+                                    </div>
+                                    <span class="spec-label-new">Combustível</span>
+                                    <span class="spec-value-new" id="detailFuel">Flex</span>
+                                </div>
+                                <div class="spec-item-new">
+                                    <div class="spec-icon-new">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="3" />
+                                            <path d="M12 1v6m0 6v6" />
+                                            <path d="M1 12h6m6 0h6" />
+                                        </svg>
+                                    </div>
+                                    <span class="spec-label-new">Câmbio</span>
+                                    <span class="spec-value-new" id="detailTransmission">Automático</span>
+                                </div>
+                                <div class="spec-item-new">
+                                    <div class="spec-icon-new">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <circle cx="12" cy="12" r="3" />
+                                        </svg>
+                                    </div>
+                                    <span class="spec-label-new">Cor</span>
+                                    <span class="spec-value-new" id="detailColor">Vermelho</span>
+                                </div>
+                            </div>
+
+                            <!-- DESCRIÇÃO -->
+                            <div class="detail-description-new">
+                                <h3>Descrição</h3>
+                                <p id="detailDesc">Chevrolet Tracker Premier turbo, SUV compacto com excelente
+                                    custo-benefício. Motor 1.0 turbo com 116cv.</p>
+                            </div>
+
+                            <!-- OPCIONAIS -->
+                            <div class="detail-optionals-new">
+                                <h3>Opcionais</h3>
+                                <div class="optionals-list" id="detailOptionals"></div>
+                            </div>
+
+                            <!-- BADGES DE CONFIANÇA -->
+                            <div class="trust-badges">
+                                <div class="trust-badge">
+                                    <div class="trust-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <path d="M9 12l2 2 4-4" />
+                                        </svg>
+                                    </div>
+                                    <div class="trust-text">
+                                        <strong>Procedência</strong>
+                                        <span>Verificada</span>
+                                    </div>
+                                </div>
+                                <div class="trust-badge">
+                                    <div class="trust-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                        </svg>
+                                    </div>
+                                    <div class="trust-text">
+                                        <strong>Garantia</strong>
+                                        <span>Inclusa</span>
+                                    </div>
+                                </div>
+                                <div class="trust-badge">
+                                    <div class="trust-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                            <circle cx="9" cy="7" r="4" />
+                                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                        </svg>
+                                    </div>
+                                    <div class="trust-text">
+                                        <strong>Atendimento</strong>
+                                        <span>Exclusivo</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COLUNA DIREITA - FORMULÁRIO -->
+                    <div class="detail-right-column">
+                        <div class="detail-form-new">
+                            <h3>Tenho Interesse</h3>
+                            <form onsubmit="sendInterest(event)">
+                                <div class="form-group-new">
+                                    <label>Nome *</label>
+                                    <input type="text" id="formName" placeholder="Seu nome completo" required>
+                                </div>
+                                <div class="form-group-new">
+                                    <label>WhatsApp *</label>
+                                    <input type="tel" id="formWhatsapp" placeholder="(11) 99999-9999" required>
+                                </div>
+                                <div class="form-group-new">
+                                    <label>E-mail</label>
+                                    <input type="email" id="formEmail" placeholder="seu@email.com">
+                                </div>
+                                <div class="form-group-new">
+                                    <label>Mensagem</label>
+                                    <textarea id="formMessage" rows="3"
+                                        placeholder="Olá, tenho interesse no Chevrolet Tracker Premier 2023. Gostaria de mais informações."></textarea>
+                                </div>
+                                <button type="submit" class="btn-submit-new">
+                                    Enviar Mensagem
+                                </button>
+                            </form>
+
+                            <a href="#" id="whatsappButton" class="btn-whatsapp-new" target="_blank"
+                                rel="noopener noreferrer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                                </svg>
+                                Chamar no WhatsApp
+                            </a>
+
+                            <a href="tel:+551123553214" class="btn-call-new">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                                Ligar Agora
+                            </a>
+
+                            <button type="button" class="btn-share-new" onclick="shareVehicle()">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="18" cy="5" r="3" />
+                                    <circle cx="6" cy="12" r="3" />
+                                    <circle cx="18" cy="19" r="3" />
+                                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                                </svg>
+                                Compartilhar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg>
+                        Sobre Nós
+                    </span>
+                    <h2 class="section-title">Uma década de <span class="highlight">excelência</span> no mercado
+                        automotivo</h2>
+                    <p>A E-CAR Motors nasceu da paixão por automóveis e do compromisso com a excelência. Há mais de 10
+                        anos, nos dedicamos a oferecer veículos premium com procedência garantida e um atendimento
+                        diferenciado que supera expectativas.</p>
+                    <p>Nossa equipe é formada por especialistas apaixonados que entendem que a compra de um veículo é
+                        mais do que uma transação - é a realização de um sonho, e estamos aqui para torná-lo realidade.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-check">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg>
+                            </div>
+                            <span>Veículos Selecionados</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-check">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg>
+                            </div>
+                            <span>Garantia</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-check">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg>
+                            </div>
+                            <span>Financiamento Próprio</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-check">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg>
+                            </div>
+                            <span>Avaliação</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="sobre carro.jpeg"
+                            alt="Showroom E-Car Motors" loading="lazy">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">10+</span>
+                        <span class="exp-text">Anos de<br>Experiência</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                    Depoimentos
+                </span>
+                <h2 class="section-title">O que nossos <span class="highlight">clientes</span> dizem</h2>
+            </div>
+
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Feedback do cliente"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">?</div>
+                        <div class="author-info">
+                            <strong>Nome do cliente</strong>
+                            <span>Veiculo comprado pelo cliente</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Feedback do cliente"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">?</div>
+                        <div class="author-info">
+                            <strong>Nome do cliente</strong>
+                            <span>Veiculo comprado pelo cliente</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Feedback do cliente"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">?</div>
+                        <div class="author-info">
+                            <strong>Nome do cliente</strong>
+                            <span>Veiculo comprado pelo cliente</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Feedback do cliente"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">?</div>
+                        <div class="author-info">
+                            <strong>Nome do cliente</strong>
+                            <span>Veiculo comprado pelo cliente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonials-nav">
+                <button class="nav-dot active" data-index="0"></button>
+                <button class="nav-dot" data-index="1"></button>
+                <button class="nav-dot" data-index="2"></button>
+                <button class="nav-dot" data-index="3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                    </svg>
+                    Contato
+                </span>
+                <h2 class="section-title">Vamos <span class="highlight">conversar</span></h2>
+                <p class="section-description">Entre em contato conosco e realize o sonho do seu próximo veículo</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-cards">
+                    <a href="https://wa.me/5511914140102" target="_blank" rel="noopener noreferrer"
+                        class="contact-card whatsapp">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3>WhatsApp</h3>
+                            <p> (11) 91414-0102</p>
+                        </div>
+                    </a>
+
+                    <a href="tel:+5511914140102" class="contact-card phone">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Telefone</h3>
+                            <p>(11) 2355-3214</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/ecar.motors/" target="_blank" rel="noopener noreferrer"
+                        class="contact-card instagram">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Instagram</h3>
+                            <p>@ecar.motors</p>
+                        </div>
+                    </a>
+
+                    <div class="contact-card location">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Endereço</h3>
+                            <p>Av. Cap. Casa, 1153<br>São Bernardo do Campo - SP</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps?q=Av.%20Cap.%20Casa,%201153%20-%20São%20Bernardo%20do%20Campo%20SP&output=embed"
+                        loading="lazy" allowfullscreen title="Mapa da localização"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <img src="logo e-car.jpeg" alt="E-CAR Motors" class="footer-logo-img">
+                    </a>
+                    <p>Veículos premium com procedência garantida e experiência de compra exclusiva.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/ecar.motors/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/5511914140102" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <a href="#home">Início</a>
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#contact">Contato</a>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p>📞 (11) 2355-3214</p>
+                    <p>📱 (11) 91414-0102</p>
+                    <p>📍 Av. Cap. Casa, 1153</p>
+                    <p>São Bernardo do Campo - SP</p>
+                </div>
+
+                <div class="footer-hours">
+                    <h4>Horários</h4>
+                    <p>Segunda a Sexta</p>
+                    <p class="hours">08:00 - 18:00</p>
+                    <p>Sábado</p>
+                    <p class="hours">09:00 - 14:00</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 E-Car Motors • Todos os direitos reservados</p>
+                <p>São Bernardo do Campo – SP</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
